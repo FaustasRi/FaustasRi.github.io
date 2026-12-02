@@ -983,3 +983,407 @@ input[type="submit"]:active {
     transition-duration: 0.01ms !important;
   }
 }
+
+.progress-overview-card,
+.skill-column,
+.achievement-card {
+  border: 1px solid rgb(231 242 247 / 10%);
+  border-radius: 18px;
+  background: #141f26;
+  box-shadow: 0 12px 28px rgb(0 0 0 / 20%);
+}
+
+.progress-overview-card {
+  padding: clamp(1.25rem, 3vw, 2rem);
+}
+
+.level-avatar-frame {
+  display: grid;
+  width: 7rem;
+  height: 7rem;
+  place-items: center;
+  overflow: hidden;
+  border: 1px solid rgb(85 181 229 / 28%);
+  border-radius: 18px;
+  background: radial-gradient(circle, #254454, #101a20 72%);
+}
+
+.level-avatar-frame img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.progress-eyebrow {
+  margin-bottom: 0.35rem;
+  color: #80cdef;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+}
+
+.current-rank {
+  margin-bottom: 0.45rem;
+  color: #ffffff;
+}
+
+.rank-level {
+  color: #a9c1cc;
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+.rank-description {
+  margin-bottom: 0;
+  color: #c5d9e2;
+}
+
+.competency-stat {
+  height: 100%;
+  min-height: 6rem;
+  padding: 1rem 1.1rem;
+  border: 1px solid rgb(231 242 247 / 9%);
+  border-radius: 13px;
+  background: #192832;
+}
+
+.competency-stat > span {
+  display: block;
+  margin-bottom: 0.35rem;
+  color: #a9c1cc;
+  font-size: 0.86rem;
+}
+
+.competency-stat strong {
+  color: #ffffff;
+  font-family: var(--heading-font);
+  font-size: 1.65rem;
+  line-height: 1.1;
+}
+
+.competency-stat strong small {
+  color: #80cdef;
+  font-family: var(--default-font);
+  font-size: 0.85rem;
+}
+
+.level-progress-panel {
+  margin-top: 1.5rem;
+  padding-top: 1.4rem;
+  border-top: 1px solid rgb(231 242 247 / 10%);
+}
+
+.progress-label-row {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 0.75rem;
+}
+
+.progress-label-row h4 {
+  margin-bottom: 0.25rem;
+  color: #ffffff;
+  font-size: 1rem;
+}
+
+.progress-label-row p {
+  margin-bottom: 0;
+  color: #a9c1cc;
+  font-size: 0.9rem;
+}
+
+.progress-percent {
+  color: #80cdef;
+  font-size: 1.2rem;
+}
+
+.level-progress-bar {
+  height: 0.8rem;
+  overflow: hidden;
+  border: 1px solid rgb(85 181 229 / 12%);
+  border-radius: 999px;
+  background: #0c151b;
+}
+
+.level-progress-bar .progress-bar {
+  border-radius: inherit;
+  background: linear-gradient(90deg, #1387c1, #55b5e5);
+  transition: width 350ms ease;
+}
+
+.level-milestones {
+  display: flex;
+  justify-content: space-between;
+  gap: 0.5rem;
+  margin: 0.7rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.level-milestones li {
+  display: flex;
+  flex-direction: column;
+  gap: 0.1rem;
+  color: #8fa9b5;
+  font-size: 0.76rem;
+}
+
+.level-milestones li strong {
+  color: #c5d9e2;
+  font-size: 0.8rem;
+}
+
+.save-status {
+  margin: 1rem 0 0;
+  color: #a9c1cc;
+  font-size: 0.84rem;
+}
+
+.skill-column {
+  height: 100%;
+  min-height: 20rem;
+  padding: 1.15rem;
+}
+
+.skill-column-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  margin-bottom: 1rem;
+  padding-bottom: 0.85rem;
+  border-bottom: 1px solid rgb(231 242 247 / 10%);
+}
+
+.skill-column-heading > div {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+}
+
+.skill-column-heading h3 {
+  margin: 0;
+  color: #ffffff;
+  font-size: 1.08rem;
+}
+
+.column-dot {
+  display: inline-block;
+  width: 0.65rem;
+  height: 0.65rem;
+  border-radius: 50%;
+  box-shadow: 0 0 0 4px rgb(255 255 255 / 5%);
+}
+
+.planned-dot {
+  background: #8c9da6;
+}
+
+.learning-dot {
+  background: #e8ad5a;
+}
+
+.completed-dot {
+  background: #54c69b;
+}
+
+.column-count {
+  display: grid;
+  min-width: 1.8rem;
+  height: 1.8rem;
+  place-items: center;
+  border-radius: 999px;
+  background: #213642;
+  color: #d8eaf2;
+  font-size: 0.82rem;
+  font-weight: 700;
+}
+
+.skill-list {
+  display: grid;
+  gap: 0.8rem;
+}
+
+.skill-card {
+  padding: 0.95rem;
+  border: 1px solid rgb(231 242 247 / 9%);
+  border-left: 3px solid #718590;
+  border-radius: 12px;
+  background: #192832;
+  transition: border-color 180ms ease, transform 180ms ease;
+}
+
+.skill-card:hover {
+  transform: translateY(-2px);
+  border-color: rgb(85 181 229 / 38%);
+}
+
+.skill-card-planned {
+  border-left-color: #8c9da6;
+}
+
+.skill-card-learning {
+  border-left-color: #e8ad5a;
+}
+
+.skill-card-completed {
+  border-left-color: #54c69b;
+}
+
+.skill-card-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 0.65rem;
+  margin-bottom: 0.9rem;
+}
+
+.skill-card-header h4 {
+  margin: 0;
+  color: #ffffff;
+  font-size: 0.98rem;
+  line-height: 1.4;
+}
+
+.skill-xp-badge {
+  flex: 0 0 auto;
+  padding: 0.2rem 0.55rem;
+  border: 1px solid rgb(85 181 229 / 24%);
+  border-radius: 999px;
+  background: rgb(19 135 193 / 12%);
+  color: #80cdef;
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+
+.skill-status-label {
+  display: block;
+  margin-bottom: 0.3rem;
+  color: #a9c1cc;
+  font-size: 0.78rem;
+}
+
+.skill-status-select.form-select {
+  min-height: 2.45rem;
+  padding: 0.45rem 2rem 0.45rem 0.7rem;
+  border-color: rgb(197 217 226 / 20%);
+  background-color: #101a20;
+  color: #e7f2f7;
+  font-size: 0.88rem;
+}
+
+.skill-status-select.form-select:focus {
+  border-color: #55b5e5;
+  box-shadow: 0 0 0 0.18rem rgb(85 181 229 / 15%);
+}
+
+.skill-empty-state {
+  margin: 0;
+  padding: 1rem 0.3rem;
+  color: #a9c1cc;
+  font-size: 0.9rem;
+}
+
+.achievement-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.9rem;
+  height: 100%;
+  padding: 1.2rem;
+  transition: border-color 180ms ease, opacity 180ms ease;
+}
+
+.achievement-card.is-locked {
+  border-color: rgb(231 242 247 / 7%);
+  background: #121b21;
+  opacity: 0.62;
+}
+
+.achievement-card.is-unlocked {
+  border-color: rgb(84 198 155 / 38%);
+  background: linear-gradient(140deg, #172b2c, #141f26 72%);
+}
+
+.achievement-icon {
+  display: grid;
+  width: 2.8rem;
+  height: 2.8rem;
+  flex: 0 0 auto;
+  place-items: center;
+  border-radius: 12px;
+  background: #213642;
+  color: #a9c1cc;
+  font-size: 1.3rem;
+}
+
+.achievement-card.is-unlocked .achievement-icon {
+  background: rgb(84 198 155 / 14%);
+  color: #7be0b6;
+}
+
+.achievement-copy {
+  flex: 1;
+}
+
+.achievement-copy h3 {
+  margin: 0 0 0.3rem;
+  color: #ffffff;
+  font-size: 1rem;
+}
+
+.achievement-copy p {
+  margin: 0;
+  color: #a9c1cc;
+  font-size: 0.86rem;
+}
+
+.achievement-state {
+  flex: 0 0 auto;
+  color: #a9c1cc;
+  font-size: 0.73rem;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.achievement-card.is-unlocked .achievement-state {
+  color: #7be0b6;
+}
+
+.avatar-credit {
+  margin: 1.5rem 0 0;
+  color: #a9c1cc;
+  font-size: 0.82rem;
+  text-align: center;
+}
+
+@media (max-width: 767.98px) {
+  .level-avatar-frame {
+    width: 5.75rem;
+    height: 5.75rem;
+    border-radius: 14px;
+  }
+
+  .progress-label-row {
+    align-items: flex-start;
+  }
+
+  .level-milestones li span {
+    font-size: 0.68rem;
+  }
+
+  .competency-stat {
+    min-height: 5.4rem;
+    padding: 0.85rem;
+  }
+
+  .competency-stat strong {
+    font-size: 1.4rem;
+  }
+
+  .skill-column {
+    min-height: auto;
+  }
+}

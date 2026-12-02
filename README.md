@@ -1,6 +1,6 @@
 # Faustas Rinkevičius – CV svetainė
 
-Svetainė tęsiama pagal 7–11 laboratorinių darbų reikalavimus. Pagrindinis puslapis yra `index.html`.
+Svetainė tęsiama pagal 7–12 laboratorinių darbų reikalavimus. Pagrindinis puslapis yra `index.html`.
 
 ## Peržiūra kompiuteryje
 
@@ -38,6 +38,13 @@ Lentelėje nurodytos paslaugos ir kainos yra mokomieji pavyzdžiai, o ne realus 
 - `assets/js/custom.js` tikrina privalomus laukus realiuoju laiku, formatuoja lietuvišką telefono numerį ir skaičiuoja įvertinimų vidurkį.
 - Formos duomenys rodomi puslapyje ir naršyklės konsolėje; jie į serverį nesiunčiami.
 - Mygtukas „Išvalyti“ atkuria pradinę formos būseną.
+
+## LD12 kompetencijų pažanga
+
+- `skills.html` puslapyje rodoma interaktyvi kompetencijų lenta su trimis būsenomis.
+- `assets/js/skills.js` generuoja įgūdžių ir pasiekimų korteles, skaičiuoja XP, lygį, rangą, progresą ir statistiką.
+- Įgūdžių būsenos išsaugomos naršyklės `localStorage` saugykloje.
+- Keturi to paties personažo lygio avatarai saugomi `assets/img/competency-level-1.svg`–`competency-level-4.svg` failuose.
 
 ## GitHub Pages
 
