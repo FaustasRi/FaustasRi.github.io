@@ -70,10 +70,84 @@
       </div>
       <div class="container" data-aos="fade-up" data-aos-delay="100">
         <div class="row justify-content-center">
-          <div class="col-lg-8">
-            <div class="info-box" data-aos="fade-up" data-aos-delay="200">
-              <h3>Privatumas</h3>
-              <p>Šiame viešame CV puslapyje telefono numerio ir el. pašto adreso neskelbiu.</p>
+          <div class="col-lg-10">
+            <div class="contact-form ld11-contact-form" data-aos="fade-up" data-aos-delay="200">
+              <h3>Parašyk man</h3>
+              <p>Užpildykite formą ir įvertinkite svetainę. Tai mokomoji forma: duomenys lieka jūsų naršyklėje ir nėra siunčiami į serverį.</p>
+
+              <form id="contact-form" class="ld11-form" novalidate>
+                <div class="row g-3">
+                  <div class="col-md-6">
+                    <label class="form-label" for="first-name">Vardas <span aria-hidden="true">*</span></label>
+                    <input class="form-control" id="first-name" name="firstName" type="text" autocomplete="given-name" aria-describedby="first-name-error" required>
+                    <small class="field-error" id="first-name-error" aria-live="polite"></small>
+                  </div>
+                  <div class="col-md-6">
+                    <label class="form-label" for="last-name">Pavardė <span aria-hidden="true">*</span></label>
+                    <input class="form-control" id="last-name" name="lastName" type="text" autocomplete="family-name" aria-describedby="last-name-error" required>
+                    <small class="field-error" id="last-name-error" aria-live="polite"></small>
+                  </div>
+                  <div class="col-md-6">
+                    <label class="form-label" for="email">El. paštas <span aria-hidden="true">*</span></label>
+                    <input class="form-control" id="email" name="email" type="email" autocomplete="email" inputmode="email" aria-describedby="email-error" required>
+                    <small class="field-error" id="email-error" aria-live="polite"></small>
+                  </div>
+                  <div class="col-md-6">
+                    <label class="form-label" for="phone">Telefono numeris <span aria-hidden="true">*</span></label>
+                    <input class="form-control" id="phone" name="phone" type="tel" autocomplete="tel" inputmode="numeric" placeholder="+370 6xx xxxxx" maxlength="14" aria-describedby="phone-hint phone-error" required>
+                    <small class="field-hint" id="phone-hint">Įveskite 8 skaitmenis, prasidedančius 6.</small>
+                    <small class="field-error" id="phone-error" aria-live="polite"></small>
+                  </div>
+                  <div class="col-12">
+                    <label class="form-label" for="address">Adresas <span aria-hidden="true">*</span></label>
+                    <textarea class="form-control" id="address" name="address" rows="3" autocomplete="street-address" aria-describedby="address-error" required></textarea>
+                    <small class="field-error" id="address-error" aria-live="polite"></small>
+                  </div>
+
+                  <fieldset class="col-12 rating-group">
+                    <legend>Įvertinkite svetainę nuo 1 iki 10 <span aria-hidden="true">*</span></legend>
+                    <div class="rating-field">
+                      <label class="form-label" for="rating-design">Kaip vertinate svetainės dizainą?</label>
+                      <div class="rating-control">
+                        <input class="form-control" id="rating-design" name="ratingDesign" type="number" min="1" max="10" step="1" placeholder="1–10" aria-describedby="rating-design-error" required>
+                        <output class="rating-value" id="rating-design-value" for="rating-design">–</output>
+                      </div>
+                      <small class="field-error" id="rating-design-error" aria-live="polite"></small>
+                    </div>
+                    <div class="rating-field">
+                      <label class="form-label" for="rating-content">Kaip vertinate svetainės turinį?</label>
+                      <div class="rating-control">
+                        <input class="form-control" id="rating-content" name="ratingContent" type="number" min="1" max="10" step="1" placeholder="1–10" aria-describedby="rating-content-error" required>
+                        <output class="rating-value" id="rating-content-value" for="rating-content">–</output>
+                      </div>
+                      <small class="field-error" id="rating-content-error" aria-live="polite"></small>
+                    </div>
+                    <div class="rating-field">
+                      <label class="form-label" for="rating-ease">Kaip vertinate naudojimo patogumą?</label>
+                      <div class="rating-control">
+                        <input class="form-control" id="rating-ease" name="ratingEase" type="number" min="1" max="10" step="1" placeholder="1–10" aria-describedby="rating-ease-error" required>
+                        <output class="rating-value" id="rating-ease-value" for="rating-ease">–</output>
+                      </div>
+                      <small class="field-error" id="rating-ease-error" aria-live="polite"></small>
+                    </div>
+                  </fieldset>
+                </div>
+
+                <div class="form-actions">
+                  <button class="btn btn-primary" id="submit-button" type="submit" disabled>
+                    <i class="bi bi-send" aria-hidden="true"></i> Siųsti
+                  </button>
+                  <button class="btn btn-outline-light" id="clear-button" type="button">
+                    <i class="bi bi-arrow-counterclockwise" aria-hidden="true"></i> Išvalyti
+                  </button>
+                </div>
+              </form>
+
+              <section class="form-results" id="form-results" aria-live="polite" aria-atomic="true" hidden>
+                <h4>Formos duomenys</h4>
+                <dl class="result-list" id="result-list"></dl>
+                <p class="result-average" id="result-average"></p>
+              </section>
             </div>
           </div>
         </div>
@@ -119,6 +193,7 @@
 
   <!-- Main JS File -->
   <script src="assets/js/main.js"></script>
+  <script src="assets/js/custom.js"></script>
 
 </body>
 

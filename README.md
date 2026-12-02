@@ -1,6 +1,6 @@
 # Faustas Rinkevičius – CV svetainė
 
-Svetainė tęsiama pagal 7–9 laboratorinių darbų reikalavimus. Pagrindinis puslapis yra `index.html`.
+Svetainė tęsiama pagal 7–11 laboratorinių darbų reikalavimus. Pagrindinis puslapis yra `index.html`.
 
 ## Peržiūra kompiuteryje
 
@@ -31,6 +31,13 @@ Lentelėje nurodytos paslaugos ir kainos yra mokomieji pavyzdžiai, o ne realus 
 - „Paslaugų“ skiltyje yra CSS sukurtas besisukantis dekoratyvinis krovimo indikatorius ir judantis gradientinis fonas.
 - „Apie“ skilties įžanginiame bloke yra dvi animuojamos CSS figūros: apskritimas ir trikampis.
 - Animacijų judesiai ir spalvų švytėjimas sumažinami, kai įrenginyje įjungtas sumažinto judesio nustatymas.
+
+## LD11 JavaScript forma
+
+- `contact.html` puslapyje pateikiama kontaktų ir trijų įvertinimų forma.
+- `assets/js/custom.js` tikrina privalomus laukus realiuoju laiku, formatuoja lietuvišką telefono numerį ir skaičiuoja įvertinimų vidurkį.
+- Formos duomenys rodomi puslapyje ir naršyklės konsolėje; jie į serverį nesiunčiami.
+- Mygtukas „Išvalyti“ atkuria pradinę formos būseną.
 
 ## GitHub Pages
 
